@@ -1,4 +1,5 @@
 # Czech Christmas Dinner
+**Moved:** from version 1.1.0 this mod lives in [vosiz/vsz-pz-mods](https://github.com/vosiz/vsz-pz-mods/tree/main/ChristmasDinner). This repository is kept for version 1.0.0 only.
 A Project Zomboid (Build 42) mod that brings a traditional Czech Christmas Eve dinner to the apocalypse: homemade mayonnaise, breadcrumbs, breaded schnitzels, boiled potatoes, potato salad and carp.
 ## Motivation
 In Czechia, Christmas Eve means potato salad and a breaded schnitzel or carp. Every family has its own salad recipe and argues about it every year. The world has ended, but the dinner doesn't have to.
